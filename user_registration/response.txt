@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<body>
+     Thankyou for submitting the details
+</body>
+</html>
